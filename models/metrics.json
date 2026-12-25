@@ -1,0 +1,51 @@
+{
+  "note": "Trained on SYNTHETIC gauge data; scores show the pipeline works, not real-world skill.",
+  "features": [
+    "temp_c",
+    "humidity_pct",
+    "pressure_hpa",
+    "wind_speed_ms",
+    "wind_dir_deg",
+    "wind_sin",
+    "wind_cos",
+    "hour_sin",
+    "hour_cos",
+    "dp_3h",
+    "dh_3h",
+    "elevation_m"
+  ],
+  "val_2023": {
+    "MAE": 0.2154643977780884,
+    "RMSE": 0.5454063366931075,
+    "R2": 0.7364529554979142,
+    "MAE_climatology_baseline": 0.4292100206879421,
+    "category_accuracy": 0.9835284824830406,
+    "POD_>=2.5": 0.4363807728557964,
+    "FAR_>=2.5": 0.12969924812030076,
+    "n": 43044
+  },
+  "test_2024": {
+    "MAE": 0.2423234298972709,
+    "RMSE": 0.6765821097851303,
+    "R2": 0.8237313628540248,
+    "MAE_climatology_baseline": 0.4892054711492739,
+    "category_accuracy": 0.9803420392229761,
+    "POD_>=2.5": 0.44155844155844154,
+    "FAR_>=2.5": 0.10939907550077041,
+    "n": 43036
+  },
+  "permutation_importance_MAE_increase": {
+    "temp_c": 0.0432,
+    "humidity_pct": 0.2153,
+    "pressure_hpa": 0.1312,
+    "wind_speed_ms": 0.0167,
+    "wind_dir_deg": 0.0,
+    "wind_sin": -0.0003,
+    "wind_cos": -0.0,
+    "hour_sin": 0.0144,
+    "hour_cos": 0.0143,
+    "dp_3h": 0.0075,
+    "dh_3h": 0.029,
+    "elevation_m": 0.2714
+  }
+}
